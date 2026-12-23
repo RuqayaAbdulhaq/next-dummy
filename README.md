@@ -8,7 +8,8 @@ A Next.js App Router + TypeScript demo for testing Railway deployment. No databa
 - Search tasks, filter by completion, and clear completed tasks.
 - See completion totals and a progress ring.
 - Open `/insights` for totals, category completion bars, and recently added tasks.
-- Navigate between Tasks and Insights with shared browser storage.
+- Open `/ideas` to add suggested tasks in one click.
+- Navigate between Tasks, Insights, and Ideas with shared browser storage.
 - Persist tasks in browser localStorage, including synchronization across tabs.
 - Responsive layout, labeled controls, and keyboard focus indicators.
 
